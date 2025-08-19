@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comedia - PELICULON!</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Libre:wght@300;400;700&family=Indie+Flower&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../Stylos/Inicio.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">
+                    <img src="../imagenes/logo.png" alt="PELICULON! Logo" class="navbar-logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="Estrenos.html">Estrenos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Accion.html">Accion</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Terror.html">Terror</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Comedia.html">Comedia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Drama.html">Dramas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Soporte.html">Soporte</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-outline-light" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar Sesion</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="movie-grid-section">
+            <h2 class="text-center">Comedia</h2>
+            <div class="section-intro text-center">
+                <p class="section-description">Preparados para reír hasta llorar.</p>
+                <img src="../imagenes/kat.png" alt="Icono de Comedia" class="section-icon"> 
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="../imagenes/cool.png" class="card-img-top" alt="Superbad (Supercool)">
+                        <div class="card-body">
+                            <h5 class="card-title">Superbad (Supercool)</h5>
+                            <p class="card-text">Dos amigos inadaptados intentan conseguir alcohol para una fiesta antes de graduarse, lo que los lleva a una serie de desventuras hilarantes.</p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#superbadModal">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="../imagenes/son.png" class="card-img-top" alt="Son Como Niños">
+                        <div class="card-body">
+                            <h5 class="card-title">Son Como Niños</h5>
+                            <p class="card-text">Un grupo de amigos de la infancia se reúne después de muchos años para un fin de semana festivo que termina en caos y muchas risas.</p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sonComoNinosModal">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="../imagenes/alan.png" class="card-img-top" alt="Qué pasó ayer?">
+                        <div class="card-body">
+                            <h5 class="card-title">Qué pasó ayer?</h5>
+                            <p class="card-text">Cuatro amigos viajan a Las Vegas para una despedida de soltero y se despiertan sin recordar nada de la noche anterior, con el novio desaparecido y un tigre en el baño.</p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#quePasoAyerModal">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="../imagenes/ted.png" class="card-img-top" alt="Ted">
+                        <div class="card-body">
+                            <h5 class="card-title">Ted</h5>
+                            <p class="card-text">Un hombre adulto comparte su vida con su oso de peluche de la infancia, Ted, quien cobró vida y se ha convertido en un compañero malhablado y fiestero.</p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#tedModal">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark text-white mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3>PELICULON!</h3>
+                    <p>Tu destino para las mejores películas. Explora estrenos, acción, terror, comedia y dramas.</p>
+                    <div class="social-links mt-3">
+                        <a href="https://www.facebook.com/profile.php?id=61579194246417&rdid=x40AgH199SqFzlxF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GgtQ6V7xS%2F" target="_blank" aria-label="Facebook" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/intent/tweet?url=https://www.peliculon.com&text=¡Mira%20esta%20película!" target="_blank" aria-label="Twitter" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/peliculon/" target="_blank" aria-label="Instagram" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="../index.html" class="text-white text-decoration-none">Inicio</a></li>
+                        <li><a href="Estrenos.html" class="text-white text-decoration-none">Estrenos</a></li>
+                        <li><a href="Accion.html" class="text-white text-decoration-none">Acción</a></li>
+                        <li><a href="Comedia.html" class="text-white text-decoration-none">Comedia</a></li>
+                        <li><a href="Drama.html" class="text-white text-decoration-none">Dramas</a></li>
+                        <li><a href="Terror.html" class="text-white text-decoration-none">Terror</a></li>
+                        <li><a href="Soporte.html" class="text-white text-decoration-none">Soporte</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope me-2"></i> info@peliculon.com</p>
+                    <p><i class="fas fa-phone me-2"></i> +123 456 7890</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Lima, Perú</p>
+                </div>
+            </div>
+            <hr class="text-white-50">
+            <div class="text-center ">
+                &copy; <span id="current-year"></span> PELICULON! Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Iniciar Sesión</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="tu-email@ejemplo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordInput" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="passwordInput" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMeCheck">
+                            <label class="form-check-label" for="rememberMeCheck">Recordarme</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Acceder</button>
+                        <div class="text-center mt-3">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#registerModal" data-bs-dismiss="modal">¿No tienes una cuenta? Regístrate</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Registrarse</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label">Nombre de Usuario</label>
+                            <input type="text" class="form-control" id="registerName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="registerPassword" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="confirmPassword" class="form-label">Confirmar Contraseña</label>
+                            <input type="password" class="form-control" id="confirmPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Crear Cuenta</button>
+                        <div class="text-center mt-3">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">¿Ya tienes una cuenta? Iniciar Sesión</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="superbadModal" tabindex="-1" aria-labelledby="superbadModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="superbadModalLabel">Superbad (Supercool)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img src="../imagenes/cool.png" class="img-fluid rounded" alt="Superbad (Supercool)">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="ratio ratio-16x9 mb-3">
+                                <video controls autoplay class="w-100">
+                                    <source src="../videos/SUPERBAD.mp4" type="video/mp4">
+                                    Tu navegador no soporta el formato de video.
+                                </video>
+                            </div>
+                            <p>Dos amigos de la escuela secundaria, Seth y Evan, están a punto de graduarse y, con la ayuda de su amigo McLovin, intentan comprar alcohol para una gran fiesta con la esperanza de perder su virginidad. Sin embargo, su plan se desvía por una serie de desventuras hilarantes con dos policías poco convencionales.</p>
+                            <hr>
+                            <h6>Director:</h6>
+                            <p>Greg Mottola</p>
+                            <h6>Reparto:</h6>
+                            <p>Jonah Hill, Michael Cera, Christopher Mintz-Plasse</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="sonComoNinosModal" tabindex="-1" aria-labelledby="sonComoNinosModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="sonComoNinosModalLabel">Son Como Niños</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img src="../imagenes/son.png" class="img-fluid rounded" alt="Son Como Niños">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="ratio ratio-16x9 mb-3">
+                                <video controls autoplay class="w-100">
+                                    <source src="../videos/SoncomoNiños.mp4" type="video/mp4">
+                                    Tu navegador no soporta el formato de video.
+                                </video>
+                            </div>
+                            <p>Después de muchos años, cinco amigos de la infancia se reúnen con sus familias para celebrar el Día del Padre en la casa del lago en la que crecieron. La reunión se convierte en una serie de eventos inesperados y caóticos, recordándoles que, a pesar de los años, en el fondo siguen siendo los mismos niños de antes.</p>
+                            <hr>
+                            <h6>Director:</h6>
+                            <p>Dennis Dugan</p>
+                            <h6>Reparto:</h6>
+                            <p>Adam Sandler, Kevin James, Chris Rock</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="quePasoAyerModal" tabindex="-1" aria-labelledby="quePasoAyerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="quePasoAyerModalLabel">Qué pasó ayer?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img src="../imagenes/alan.png" class="img-fluid rounded" alt="Qué pasó ayer?">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="ratio ratio-16x9 mb-3">
+                                <video controls autoplay class="w-100">
+                                    <source src="../videos/QuePasoAyer.mp4" type="video/mp4">
+                                    Tu navegador no soporta el formato de video.
+                                </video>
+                            </div>
+                            <p>Tres amigos se despiertan de una despedida de soltero en Las Vegas sin recordar nada de la noche anterior. Con el novio desaparecido, deben reconstruir los eventos de la noche para encontrarlo a tiempo para su boda, lo que los lleva a descubrir que la noche fue mucho más loca de lo que imaginaban.</p>
+                            <hr>
+                            <h6>Director:</h6>
+                            <p>Todd Phillips</p>
+                            <h6>Reparto:</h6>
+                            <p>Bradley Cooper, Ed Helms, Zach Galifianakis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tedModal" tabindex="-1" aria-labelledby="tedModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tedModalLabel">Ted</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img src="../imagenes/ted.png" class="img-fluid rounded" alt="Ted">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="ratio ratio-16x9 mb-3">
+                                <video controls autoplay class="w-100">
+                                    <source src="../videos/TED.mp4" type="video/mp4">
+                                    Tu navegador no soporta el formato de video.
+                                </video>
+                            </div>
+                            <p>La historia de un hombre adulto que vive con su oso de peluche, Ted, quien cobró vida en su infancia. A medida que su relación con su novia se vuelve más seria, John debe decidir entre su inmadura amistad con Ted y su futuro amoroso.</p>
+                            <hr>
+                            <h6>Director:</h6>
+                            <p>Seth MacFarlane</p>
+                            <h6>Reparto:</h6>
+                            <p>Mark Wahlberg, Mila Kunis, Seth MacFarlane</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
